@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  gap: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+.hero {
+  margin-top: 40px;
+  text-align: center;
+}
+p {
+  margin-top: 20px;
+}
+button {
+  padding: 20px;
+  background-color: aqua;
+  margin-top: 20px;
+}
+video {
+  width: 1000px;
+}
+audio {
+  margin-top: 50px;
+}
+body {
+  background-color: aqua;
+  color: darkblue;
+}
